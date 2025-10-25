@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: #f7f9fb;
+  color: #333;
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* ENCABEZADO */
+.header {
+  background: linear-gradient(135deg, #6a9bf8, #88d1f2);
+  color: #fff;
+  text-align: center;
+  padding: 2.5rem 1rem;
+  border-bottom: 5px solid #b3e5fc;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.profile-img {
+  border-radius: 50%;
+  border: 4px solid #fff;
+  width: 130px;
+  height: 130px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+.profile-img:hover {
+  transform: scale(1.05);
+}
+
+h1 {
+  margin-top: 1rem;
+  font-size: 1.9rem;
+}
+
+.title {
+  font-weight: 300;
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+/* BOTÓN */
+.btn {
+  margin-top: 1rem;
+  background: #fff;
+  color: #007acc;
+  border: none;
+  padding: 0.7rem 1.4rem;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+}
+.btn:hover {
+  background: #007acc;
+  color: #fff;
+}
+
+/* CUERPO */
+main {
+  flex: 1;
+  padding: 2rem 8%;
+  animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+.section {
+  margin-bottom: 2rem;
+  background: #fff;
+  padding: 1.8rem;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.section:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+}
+
+.section h2 {
+  color: #007acc;
+  margin-bottom: 1rem;
+  border-left: 5px solid #00bcd4;
+  padding-left: 0.5rem;
+}
+
+/* SKILLS */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.skills span {
+  background: #00bcd4;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  transition: background 0.3s;
+}
+.skills span:hover {
+  background: #0097a7;
+}
+
+/* PORTAFOLIO */
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background: #fdfdfd;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+  color: #004aad;
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.card p {
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+}
+
+.card a {
+  text-decoration: none;
+  color: #007acc;
+  font-weight: 600;
+}
+.card a:hover {
+  color: #004aad;
+  text-decoration: underline;
+}
+
+/* CONTACTO */
+.contact p {
+  margin-bottom: 0.5rem;
+}
+
+/* PIE */
+.footer {
+  background: #007acc;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  border-top: 5px solid #00bcd4;
+}
